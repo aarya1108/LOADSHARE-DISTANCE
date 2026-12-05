@@ -1,11 +1,12 @@
-<div align="center">
+# FarePulse — Real-Time LoadShare & Multi-App Fare/Km Overlay HUD
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+## Direct APK Download & Installation
+An installable signed Android APK is pre-built and included directly in this repository:
+- **APK File Path**: [`release/FarePulse-installable.apk`](release/FarePulse-installable.apk)
 
-  <h1>Built with AI Studio</h2>
-
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+### How to Install on Your Android Phone:
+1. Open [`release/FarePulse-installable.apk`](release/FarePulse-installable.apk) on GitHub and click **Download Raw File** (or download the APK directly from AI Studio's **Settings / Export → Generate APK** menu).
+2. Open the downloaded `FarePulse-installable.apk` on your Android device and allow installation.
+3. Launch **FarePulse** and tap:
+   - **Enable** under *Accessibility Order Scraper* (to read pickup, drop-off, and ₹ payout when a new order pops up).
+   - **Allow Popup** under *Top-10% Screen Popup Overlay* (to show the compact ₹/km banner on top of LoadShare, Swiggy Instamart, Flipkart Minutes, Amazon, Swiggy, Zomato, Blinkit, BigBasket, and Zepto).

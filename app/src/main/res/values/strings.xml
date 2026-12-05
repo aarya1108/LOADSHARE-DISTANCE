@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">FarePulse</string>
+    <string name="accessibility_service_label">FarePulse Order Scraper</string>
+    <string name="accessibility_service_description">Monitors active delivery partner dispatch popups in real time to extract pickup, drop-off, and payout offer details with minimal battery impact, calculating instant fare-per-kilometer metrics.</string>
+    <string name="hud_title">FAREPULSE LIVE HUD</string>
+    <string name="tab_monitor">Live Monitor</string>
+    <string name="tab_simulator">Order Sandbox</string>
+    <string name="tab_history">Scrape Log</string>
+    <string name="tab_settings">Engine &amp; Tuning</string>
+    <string name="status_active">ACTIVE • EVENT-DRIVEN</string>
+    <string name="status_standby">STANDBY • READY</string>
+    <string name="btn_enable_accessibility">Enable Accessibility Scraper</string>
+    <string name="btn_enable_overlay">Grant System Overlay HUD</string>
+    <string name="btn_trigger_dispatch">Simulate Live Order Popup</string>
+    <string name="btn_parse_custom">Scrape &amp; Calculate Now</string>
+    <string name="verdict_accept">HIGH YIELD • TAKE ORDER</string>
+    <string name="verdict_borderline">MODERATE • BORDERLINE</string>
+    <string name="verdict_decline">LOW YIELD • SKIP ORDER</string>
+</resources>

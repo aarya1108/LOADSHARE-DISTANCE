@@ -1,0 +1,6 @@
+{
+  "name": "FarePulse",
+  "description": "Real-time accessibility screen-scraper and low-latency fare-per-kilometer overlay HUD for delivery drivers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
